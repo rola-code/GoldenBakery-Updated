@@ -1,0 +1,6 @@
+{
+  "name": "Golden Bakery",
+  "description": "واجهة ويب احترافية لمخبز Golden Bakery لاستعراض المخبوزات والحلويات وتخصيص الطلبات وحساب عرض السعر النهائي تلقائياً.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
